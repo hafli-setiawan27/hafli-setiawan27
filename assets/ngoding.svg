@@ -78,7 +78,7 @@
     </g>
 
     <!-- caption -->
-    <text x="300" y="201" text-anchor="middle" font-size="13" fill="#8b949e">jam 3 pagi, masih ngoding_
+    <text x="300" y="201" text-anchor="middle" font-size="13" fill="#8b949e">POV Ngoding Pagi - Pagi 
       <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" repeatCount="indefinite"/>
     </text>
   </g>
