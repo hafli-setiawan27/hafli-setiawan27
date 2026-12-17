@@ -1,85 +1,152 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="220" viewBox="0 0 600 220" font-family="Consolas, 'Courier New', monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="220" viewBox="0 0 600 220" font-family="Consolas, &#39;Courier New&#39;, monospace">
   <defs>
-    <clipPath id="r"><rect width="600" height="220" rx="16"/></clipPath>
+    <clipPath id="r"><rect width="600" height="220" rx="16" /></clipPath>
+    <radialGradient id="screenGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7ee787" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#7ee787" stop-opacity="0" />
+    </radialGradient>
   </defs>
   <g clip-path="url(#r)">
-    <rect width="600" height="220" fill="#0d1117"/>
+    <rect width="600" height="220" fill="#0d1117" />
 
-    <!-- stars + moon -->
+    
     <g fill="#e6edf3">
-      <circle cx="60" cy="30" r="1.5"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>
-      <circle cx="330" cy="26" r="1"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
-      <circle cx="450" cy="60" r="1.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.4s" repeatCount="indefinite"/></circle>
-      <circle cx="30" cy="100" r="1"><animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="60" cy="30" r="1.5"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite" /></circle>
+      <circle cx="330" cy="26" r="1"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite" /></circle>
+      <circle cx="450" cy="60" r="1.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.4s" repeatCount="indefinite" /></circle>
+      <circle cx="30" cy="100" r="1"><animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite" /></circle>
     </g>
-    <circle cx="540" cy="42" r="18" fill="#e6edf3"/>
-    <circle cx="549" cy="36" r="16" fill="#0d1117"/>
+    <circle cx="540" cy="42" r="18" fill="#e6edf3" />
+    <circle cx="549" cy="36" r="16" fill="#0d1117" />
 
-    <!-- desk -->
-    <rect y="170" width="600" height="50" fill="#161b22"/>
-    <rect y="167" width="600" height="4" fill="#30363d"/>
+    
+    <g fill="#7ee787" font-size="9" opacity="0.45">
+      <text x="68" y="72">&lt;/&gt;
+        <animate attributeName="opacity" values="0.2;0.6;0.2" dur="3.6s" repeatCount="indefinite" />
+      </text>
+      <text x="86" y="138">{}
+        <animate attributeName="opacity" values="0.5;0.15;0.5" dur="2.9s" repeatCount="indefinite" />
+      </text>
+    </g>
 
-    <!-- body + arm -->
-    <rect x="140" y="110" width="64" height="60" rx="14" fill="#30363d"/>
-    <line x1="195" y1="135" x2="262" y2="164" stroke="#484f58" stroke-width="12" stroke-linecap="round"/>
+    
+    <ellipse cx="255" cy="135" rx="65" ry="50" fill="url(#screenGlow)" />
 
-    <!-- head nodding off -->
+    
+    <rect y="170" width="600" height="50" fill="#161b22" />
+    <rect y="167" width="600" height="4" fill="#30363d" />
+
+    
+    <path d="M202 146 Q226 144 256 163" fill="none" stroke="#080a0f" stroke-width="14" stroke-linecap="round" />
+    <path d="M202 146 Q226 144 256 163" fill="none" stroke="#2c303a" stroke-width="10" stroke-linecap="round" />
+
+    
     <g>
-      <animateTransform attributeName="transform" type="rotate"
-        values="4 170 130;18 170 130;26 170 130;0 170 130;4 170 130"
-        keyTimes="0;0.4;0.6;0.65;1" dur="4s" repeatCount="indefinite"/>
-      <circle cx="170" cy="88" r="26" fill="#c9d1d9"/>
-      <path d="M144 86 C142 60 196 56 198 82 C184 72 160 74 144 86 Z" fill="#484f58"/>
-      <ellipse cx="184" cy="91" rx="4" ry="4" fill="#0d1117">
-        <animate attributeName="ry" values="4;4;1;1;5;4" keyTimes="0;0.35;0.45;0.62;0.66;1" dur="4s" repeatCount="indefinite"/>
-      </ellipse>
+      <animateTransform attributeName="transform" type="rotate" values="0 165 152;7 165 152;11 165 152;-1 165 152;0 165 152" keyTimes="0;0.4;0.6;0.66;1" dur="4s" repeatCount="indefinite" />
+
+      
+      <path d="M136 96 C132 82 124 72 114 68 C108 66 105 56 109 48 C111 44 114 48 113 54 C112 58 116 61 119 57 C121 53 122 45 126 42 C129 40 130 46 127 52 C125 56 128 60 132 62 C135 58 135 52 138 50 C141 48 143 54 140 62 C138 69 143 82 146 93 Z" fill="#8c5a3c" stroke="#080a0f" stroke-width="2.5" stroke-linejoin="round" />
+      <path d="M138 89 C134 77 125 69 116 66" fill="none" stroke="#b37b56" stroke-width="1.5" stroke-linecap="round" opacity="0.6" />
+
+      
+      <path d="M188 94 C193 80 202 71 213 68 C220 66 225 56 221 47 C219 42 215 46 216 53 C217 57 212 60 209 55 C207 51 206 43 202 41 C199 40 198 46 201 52 C203 56 199 61 195 62 C192 58 192 51 189 49 C186 48 184 54 187 62 C189 70 183 82 180 92 Z" fill="#8c5a3c" stroke="#080a0f" stroke-width="2.5" stroke-linejoin="round" />
+      <path d="M186 87 C192 76 202 68 212 66" fill="none" stroke="#b37b56" stroke-width="1.5" stroke-linecap="round" opacity="0.6" />
+
+      
+      <path d="M128 104 C112 92 98 92 97 104 C96 116 108 119 124 114 Z" fill="#8c5a3c" stroke="#080a0f" stroke-width="2.5" stroke-linejoin="round" />
+      <path d="M122 106 C112 99 103 99 103 105 C103 111 111 113 120 110 Z" fill="#e6b89c" />
+
+      
+      <path d="M198 104 C214 92 228 92 229 104 C230 116 218 119 202 114 Z" fill="#8c5a3c" stroke="#080a0f" stroke-width="2.5" stroke-linejoin="round" />
+      <path d="M204 106 C214 99 223 99 223 105 C223 111 215 113 206 110 Z" fill="#e6b89c" />
+
+      
+      <path d="M116 168 L108 148 L116 120 L132 98 L160 88 L188 94 L208 116 L218 146 L208 168 Z" fill="#2c303a" stroke="#080a0f" stroke-width="3" stroke-linejoin="round" />
+      
+      <polygon points="116,120 132,98 160,88 156,112 126,130" fill="#434856" />
+      <polygon points="160,88 188,94 208,116 184,122 156,112" fill="#363b47" />
+      <polygon points="108,148 116,120 126,130 132,168 116,168" fill="#23262e" />
+      <polygon points="184,122 208,116 218,146 208,168 182,168" fill="#1e2027" />
+      
+      <circle cx="145" cy="100" r="2.2" fill="#525868" />
+      <circle cx="153" cy="96" r="1.4" fill="#525868" />
+      <circle cx="136" cy="106" r="1.5" fill="#525868" />
+
+      
+      <g fill="#0d1117">
+        <ellipse cx="149" cy="133" rx="4.5" ry="5.5">
+          <animate attributeName="ry" values="5.5;5.5;1;1;6;5.5" keyTimes="0;0.35;0.45;0.62;0.67;1" dur="4s" repeatCount="indefinite" />
+        </ellipse>
+        <ellipse cx="182" cy="133" rx="4.5" ry="5.5">
+          <animate attributeName="ry" values="5.5;5.5;1;1;6;5.5" keyTimes="0;0.35;0.45;0.62;0.67;1" dur="4s" repeatCount="indefinite" />
+        </ellipse>
+      </g>
+
+      
+      <g stroke="#080a0f" stroke-width="2.5">
+        
+        <rect x="132" y="120" width="30" height="24" rx="7" fill="#c9d1d9" fill-opacity="0.16" />
+        
+        <rect x="169" y="120" width="30" height="24" rx="7" fill="#c9d1d9" fill-opacity="0.16" />
+        
+        <rect x="132" y="120" width="30" height="24" rx="7" fill="none" stroke="#484f58" stroke-width="1.2" />
+        <rect x="169" y="120" width="30" height="24" rx="7" fill="none" stroke="#484f58" stroke-width="1.2" />
+        
+        <path d="M162 128 Q165.5 125 169 128" fill="none" stroke="#080a0f" stroke-width="3.5" stroke-linecap="round" />
+        <path d="M132 127 L116 125" fill="none" stroke="#080a0f" stroke-width="3.5" stroke-linecap="round" />
+        <path d="M199 127 L211 128" fill="none" stroke="#080a0f" stroke-width="3" stroke-linecap="round" />
+      </g>
+      
+      <path d="M137 125 L144 125 L139 139 L136 139 Z" fill="#e6edf3" opacity="0.22" />
+      <path d="M174 125 L181 125 L176 139 L173 139 Z" fill="#e6edf3" opacity="0.22" />
     </g>
 
-    <!-- zzz -->
+    
     <g fill="#8b949e" font-weight="bold">
-      <text x="206" y="62" font-size="18">Z
-        <animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite"/>
-        <animateTransform attributeName="transform" type="translate" values="0,0;20,-30" dur="3s" repeatCount="indefinite"/>
+      <text x="228" y="64" font-size="18">Z
+        <animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0;20,-30" dur="3s" repeatCount="indefinite" />
       </text>
-      <text x="206" y="62" font-size="13">z
-        <animate attributeName="opacity" values="0;1;0" dur="3s" begin="1s" repeatCount="indefinite"/>
-        <animateTransform attributeName="transform" type="translate" values="0,0;20,-30" dur="3s" begin="1s" repeatCount="indefinite"/>
+      <text x="228" y="64" font-size="13">z
+        <animate attributeName="opacity" values="0;1;0" dur="3s" begin="1s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0;20,-30" dur="3s" begin="1s" repeatCount="indefinite" />
       </text>
-      <text x="206" y="62" font-size="10">z
-        <animate attributeName="opacity" values="0;1;0" dur="3s" begin="2s" repeatCount="indefinite"/>
-        <animateTransform attributeName="transform" type="translate" values="0,0;20,-30" dur="3s" begin="2s" repeatCount="indefinite"/>
+      <text x="228" y="64" font-size="10">z
+        <animate attributeName="opacity" values="0;1;0" dur="3s" begin="2s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0;20,-30" dur="3s" begin="2s" repeatCount="indefinite" />
       </text>
     </g>
 
-    <!-- laptop -->
-    <rect x="250" y="165" width="130" height="6" rx="3" fill="#484f58"/>
-    <rect x="260" y="96" width="110" height="69" rx="6" fill="#161b22" stroke="#484f58" stroke-width="3"/>
+    
+    <rect x="250" y="165" width="130" height="6" rx="3" fill="#484f58" />
+    <rect x="260" y="96" width="110" height="69" rx="6" fill="#161b22" stroke="#484f58" stroke-width="3" />
     <g font-size="10" fill="#7ee787">
       <text x="270" y="118">if (ngantuk) {</text>
       <text x="270" y="134" fill="#8b949e">  kopi++;</text>
       <text x="270" y="150">}</text>
       <rect x="279" y="141" width="6" height="11" fill="#e6edf3">
-        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
       </rect>
     </g>
 
-    <!-- coffee -->
-    <rect x="420" y="138" width="30" height="30" rx="5" fill="#30363d"/>
-    <path d="M450 146 C463 146 463 162 450 162" fill="none" stroke="#30363d" stroke-width="4"/>
+    
+    <rect x="420" y="138" width="30" height="30" rx="5" fill="#30363d" />
+    <path d="M450 146 C463 146 463 162 450 162" fill="none" stroke="#30363d" stroke-width="4" />
+    <text x="435" y="156" text-anchor="middle" font-size="9" fill="#8b949e">&lt;/&gt;</text>
     <g fill="none" stroke="#8b949e" stroke-width="2" stroke-linecap="round">
       <path d="M428 130 C423 122 433 118 428 110">
-        <animate attributeName="opacity" values="0;0.8;0" dur="2.4s" repeatCount="indefinite"/>
-        <animateTransform attributeName="transform" type="translate" values="0,5;0,-5" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.8;0" dur="2.4s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,5;0,-5" dur="2.4s" repeatCount="indefinite" />
       </path>
       <path d="M441 130 C436 122 446 118 441 110">
-        <animate attributeName="opacity" values="0;0.8;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
-        <animateTransform attributeName="transform" type="translate" values="0,5;0,-5" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.8;0" dur="2.4s" begin="0.8s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,5;0,-5" dur="2.4s" begin="0.8s" repeatCount="indefinite" />
       </path>
     </g>
 
-    <!-- caption -->
+    
     <text x="300" y="201" text-anchor="middle" font-size="13" fill="#8b949e">POV Ngoding Pagi - Pagi 
-      <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" repeatCount="indefinite" />
     </text>
   </g>
 </svg>
